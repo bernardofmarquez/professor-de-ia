@@ -59,6 +59,8 @@ def barra_lateral():
             st.divider()
             st.caption("Trabalho final de Sistemas Nebulosos, UFMG. Explicações por IA generativa ancoradas em valores calculados pelo programa.")
             return
+        if "provedor" not in st.session_state and ia.chave_ambiente("gemini"):
+            st.session_state["provedor"] = "gemini"  # versão online com chave própria: a IA já começa ligada
         prov = st.selectbox(
             "Provedor",
             list(ia.PROVEDORES),

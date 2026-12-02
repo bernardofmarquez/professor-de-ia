@@ -2,6 +2,8 @@
 
 Execute com:  streamlit run app.py
 """
+
+import pandas  # noqa: F401  (carregado antes dos gráficos para evitar importação parcial com várias sessões)
 import os
 
 import streamlit as st

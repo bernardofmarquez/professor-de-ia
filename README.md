@@ -2,6 +2,8 @@
 
 Trabalho final da disciplina Sistemas Nebulosos (UFMG, 2026/2). Formato escolhido: **programa computacional interativo** (tutor virtual com explicações adaptativas).
 
+Alunos: Bernardo Fonseca Marquez e Lorena de Paula Santos.
+
 O conteúdo vai da definição de sistema nebuloso aos conjuntos nebulosos, operadores, relações, inferência e controle. Cada página combina uma simulação calculada pelo programa com explicações produzidas por um modelo de linguagem (Gemini ou OpenAI) a partir dos números da própria simulação. A IA explica, mas não calcula.
 
 ## Como executar
