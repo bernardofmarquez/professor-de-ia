@@ -1,0 +1,11 @@
+streamlit>=1.50
+scikit-fuzzy>=0.5.0
+networkx>=3.0
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+plotly>=5.20
+matplotlib>=3.7
+google-genai>=1.0
+openai>=1.40
+pytest>=8.0
